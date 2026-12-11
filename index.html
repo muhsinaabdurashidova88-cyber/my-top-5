@@ -1,0 +1,171 @@
+
+<style>
+.top-music {
+    background: #080808;
+    color: white;
+    padding: 70px 8%;
+    font-family: Arial, sans-serif;
+}
+
+.top-music h2 {
+    font-size: 42px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.top-music h2 span {
+    color: #e50924;
+}
+
+.top-subtitle {
+    color: #777;
+    margin-bottom: 35px;
+    letter-spacing: 3px;
+}
+
+.top-track {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 15px;
+    border-bottom: 1px solid #292929;
+    transition: 0.3s;
+}
+
+.top-track:hover {
+    background: #171717;
+    transform: translateX(5px);
+}
+
+.track-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #e50924;
+    width: 40px;
+}
+
+.track-info {
+    flex: 1;
+}
+
+.track-info h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.track-info p {
+    color: #888;
+    font-size: 13px;
+}
+
+.top-track button {
+    background: transparent;
+    border: 1px solid #e50924;
+    color: #e50924;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.top-track button:hover {
+    background: #e50924;
+    color: white;
+}
+
+#top-result {
+    color: #e50924;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 17px;
+}
+
+@media(max-width: 600px) {
+    .top-music h2 {
+        font-size: 30px;
+    }
+
+    .top-track {
+        gap: 10px;
+    }
+
+    .track-info h3 {
+        font-size: 13px;
+    }
+
+    .top-track button {
+        padding: 8px;
+        font-size: 11px;
+    }
+}
+</style>
+
+<section class="top-music">
+
+    <h2>MY <span>TOP 5</span></h2>
+    <p class="top-subtitle">MY FAVORITE MUSIC.</p>
+
+    <div class="top-track">
+        <div class="track-number">01</div>
+        <div class="track-info">
+            <h3>LET THE WORLD BURN (Remix)</h3>
+            <p>Chris Grey, G-Eazy, Ari Abdul</p>
+        </div>
+        <button onclick="chooseTop(0)">SELECT</button>
+    </div>
+
+    <div class="top-track">
+        <div class="track-number">02</div>
+        <div class="track-info">
+            <h3>Soul On Fire</h3>
+            <p>Chris Grey, Neoni</p>
+        </div>
+        <button onclick="chooseTop(1)">SELECT</button>
+    </div>
+
+    <div class="top-track">
+        <div class="track-number">03</div>
+        <div class="track-info">
+            <h3>Mind Games (Remix)</h3>
+            <p>Sickick, Chris Grey</p>
+        </div>
+        <button onclick="chooseTop(2)">SELECT</button>
+    </div>
+
+    <div class="top-track">
+        <div class="track-number">04</div>
+        <div class="track-info">
+            <h3>ALWAYS BEEN YOU</h3>
+            <p>Chris Grey</p>
+        </div>
+        <button onclick="chooseTop(3)">SELECT</button>
+    </div>
+
+    <div class="top-track">
+        <div class="track-number">05</div>
+        <div class="track-info">
+            <h3>WRONG</h3>
+            <p>Chris Grey</p>
+        </div>
+        <button onclick="chooseTop(4)">SELECT</button>
+    </div>
+
+    <div id="top-result">
+        CHOOSE YOUR FAVORITE TRACK.
+    </div>
+
+</section>
+
+<script>
+const myTop5 = [
+    "LET THE WORLD BURN (Remix)",
+    "Soul On Fire",
+    "Mind Games (Remix)",
+    "ALWAYS BEEN YOU",
+    "WRONG"
+];
+
+function chooseTop(number) {
+    document.getElementById("top-result").innerText =
+        "YOUR CHOICE: " + myTop5[number];
+}
+</script>
